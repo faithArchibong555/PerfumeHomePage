@@ -1,0 +1,208 @@
+:root {
+    --bg-color: #F3F0FF;
+    --text-main: #000000;
+    --text-muted: #555555;
+    --accent: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    overflow-x: hidden;
+}
+
+/* Navigation */
+header {
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px 25px;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.logo { font-weight: 700; font-size: 1.2rem; }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.cart-btn, .register-btn {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    padding: 40px 100px;
+    min-height: 80vh;
+    align-items: flex-start;
+}
+
+.hero-content {
+    flex: 1;
+    padding-top: 50px;
+}
+
+.social-proof {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: #fff;
+    width: fit-content;
+    padding: 5px 15px;
+    border-radius: 30px;
+}
+
+.avatars img {
+    width: 30px;
+    border-radius: 50%;
+    margin-right: -10px;
+    border: 2px solid white;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.italic-font {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    background: #000;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Testimonial Card */
+.testimonial {
+    margin-top: 80px;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 450px;
+    position: relative;
+}
+
+.quote-mark { font-size: 3rem; color: #999; display: block; height: 30px;}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.user-info img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Visuals Section */
+.hero-image-container {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-bottle {
+    width: 70%;
+    z-index: 2;
+    filter: drop-shadow(0 20px 50px rgba(0,0,0,0.1));
+}
+
+.glow-bg {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255,255,255,1) 0%, rgba(243,240,255,0) 70%);
+    z-index: 1;
+}
+
+.mini-cards {
+    position: absolute;
+    bottom: -50px;
+    right: 0;
+    display: flex;
+    gap: 20px;
+    z-index: 3;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.small-btn {
+    margin-top: 5px;
+    background: #000;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    cursor: pointer;
+}
